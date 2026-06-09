@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/administracion-del-sitio
+---
+
 # 💻 Administración del sitio
 
 
@@ -18,6 +25,6 @@
 [puntos-de-recogida.md](puntos-de-recogida.md)
 {% endcontent-ref %}
 
-{% content-ref url="tamano-de-imagenes/" %}
-[tamano-de-imagenes](tamano-de-imagenes/)
+{% content-ref url="tamano-de-imagenes.md" %}
+[tamano-de-imagenes.md](tamano-de-imagenes.md)
 {% endcontent-ref %}

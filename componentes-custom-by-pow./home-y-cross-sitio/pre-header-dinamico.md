@@ -1,45 +1,34 @@
-# 📌 Pre-Header Dinámico
+# 📌 Pre-header dinámico
 
-## Descripción
+### Descripción <a href="#descripcion" id="descripcion"></a>
 
-Permite mostrar mensajes distintos en una línea que se va moviendo lateralmente en el pre-header. El mismo queda fijo al scrollear en la home, sábana o ficha.
+Este componente permite mostrar diferentes mensajes cortos que se van desplazando hacia la izquierda constantemente. Los mensajes podrán modificarse desde el Site Editor, donde cada Texto RTF es un mensaje dinámico y se concatenan con un caracter que los separa en la misma linea. <br>
 
-{% hint style="info" %}
-Los mensajes podrán modificarse desde el Site Editor, donde cada Texto RTF es un mensaje dinámico.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/image (212).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/1-farm.gif" alt=""><figcaption></figcaption></figure>
+## Pasos para la configuración
 
-## **Pasos para la configuración**
+1. Ingresar a **Storefront > Site editor.**&#x20;
+2.  Para ingresar al bloque, debemos buscar el bloque llamado Pre-Header Animation y hacerle click. <br>
 
-1. Acceder al administrador de VTEX.
-2. Ingresar por **Storefront** → **Site Editor**.
-3.  Una vez en el sitio, se deberá seleccionar la herramienta del puntero y hacer click en el bloque del Pre-Header.<br>
+    <figure><img src="../../.gitbook/assets/15 (2).png" alt=""><figcaption></figcaption></figure>
+3. Al ingresar al bloque podemos visualizar y modificar las configuraciones generales del bloque:
+   1. **Velocidad de la animación (segundos):** Desde aquí podemos configurar la velocidad en la que se van moviendo los mensajes en segundos.&#x20;
+   2. **Pausar al pasar el mouse:** Si esta opción se encuentra activa, el pre-header pausará su animación al posar el mouse sobre el mismo.&#x20;
+   3. **Separador entre bloques:** Acá podemos configurar un caracter que funcionará como separador entre los mensajes. Por defecto se encuentra configurado el caracter **|**
+   4. **Color de fondo:** Desde esta opción se configurará el color de fondo de los mensajes.&#x20;
+   5.  **Color de texto:** Desde esta opción se configurará el color del texto de los mensajes. <br>
 
-    <figure><img src="../../.gitbook/assets/2 (14).png" alt=""><figcaption></figcaption></figure>
-4.  Una vez seleccionado, se abre el bloque que permite agregar o modificar los textos que se visualizarán en el bloque. Desde el botón +Agregar podemos crear un nuevo texto, mientras que si ingresamos por alguno de los bloques de texto ya creados podremos editarlo:<br>
+       <figure><img src="../../.gitbook/assets/image (202).png" alt=""><figcaption></figcaption></figure>
+   6.  **Mensajes:** Desde el botón **+Agregar** podemos sumar los mensajes que necesitemos mostrar en el pre-header. <br>
 
-    <figure><img src="../../.gitbook/assets/3 (11).png" alt=""><figcaption></figcaption></figure>
-
-
-5. Al ingresar al bloque, debemos completar algunos datos que permitirán que el bloque se muestre o no:
-   1. **Modo de texto:** Rich text.
-   2. **Título:** Debemos completar la leyenda que queremos que se visualice en el pre-header.
-   3. **Modo call to action:** Botón.
-   4.  **URL de call to action:** Debemos completar el link al cual queremos que redirija al hacer click (en caso de necesitarlo). <br>
-
-       <figure><img src="../../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
-   5. **Tipo de redirección del link de call to action:** Podemos elegir entre
-      1. El link se abre en una nueva pestaña: Recomendamos utilizarlo cuando no queremos sacar al cliente de lo que está visualizando (por ej, si queremos redirigir a una landing de promociones bancarias).
-      2.  El link se abre en la misma pestaña: Recomendamos utilizarlo cuando queremos sacar al cliente de lo que está visualizando (por ej, si queremos redirigir su atención a una colección en particular). <br>
-
-          <figure><img src="../../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
-   6. **Posición del texto:** Centro
-   7.  **Alineación del texto:** Centro<br>
-
-       <figure><img src="../../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (203).png" alt=""><figcaption></figcaption></figure>
 
 
-6. Al finalizar, debemos hacer click en **Aplicar** para que se guarden los cambios en esta leyenda.&#x20;
+4. Si ingresamos a algunos de los mensajes configurados, podemos ver las configuraciones a realizar para cada mensaje:
+   1. **Texto del mensaje:** Aquí completaremos el mensaje que queremos que se muestre en el pre-header.
+   2. **URL (opcional):** De forma opcional, podemos configurar una URL para que cuando el cliente haga click en el mensaje redirija a dicho link.&#x20;
+   3.  **Target del enlace:** En caso de configurar una URL en el paso anterior, debemos elegir desde esta opción si queremos que ese link se abra en la **Misma pestaña** o **Nueva pestaña.**<br>
 
-<br>
+       <figure><img src="../../.gitbook/assets/image (204).png" alt=""><figcaption></figcaption></figure>
+5. Una vez configurado el mensaje, hacemos click en **Aplicar** para que se apliquen los cambios al mensaje y al volver al componente hacemos click en **Guardar** para que se reflejen en el sitio.&#x20;

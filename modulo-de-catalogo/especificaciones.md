@@ -17,6 +17,10 @@ layout:
     visible: true
   actions:
     visible: true
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-catalogo/especificaciones
 ---
 
 # 👕 Especificaciones
@@ -41,13 +45,11 @@ Si por el otro lado, se trata de una especificación como la que hablamos anteri
 
 Antes de la carga, debemos realizar la configuración de las especificaciones. La configuración se puede hacer únicamente a través del administrador, por lo que debemos dirigirnos a Categorías.<br>
 
-<figure><img src="../.gitbook/assets/5 (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/8 (2).png" alt=""><figcaption></figcaption></figure>
 
 Una vez ahí, debemos determinar en qué nivel del árbol nos conviene crear la especificación, y para ello hay que hacer un análisis de la especificación que crearemos.
 
-Por ejemplo: Si la especificación que deseamos crear es específica de camisas, nos conviene crearla directamente en Camisas. Si la creamos en "Pantalones", no la tendremos disponible en el resto de las categorías. Si por el otro lado la creamos en "Shop", tendremos en "Pantalones", "Shorts" y "Vestidos" esa misma especificación que sólo era necesaria para "Camisas".<br>
-
-<figure><img src="../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
+Por ejemplo: Si la especificación que deseamos crear es específica de **Cortinas**, nos conviene crearla directamente en **Cortinas**. Si la creamos en **Baño**, tendremos en **"Accesorios"** y en "**Alfombras"** esa misma especificación que sólo era necesaria para **Cortinas**.
 
 Por ello, siempre es recomendado crear la especificación en la categoría justa a la que alcanza la especificación.
 
@@ -57,9 +59,9 @@ No se recomienda jamás crear especificaciones sobre la categoría raíz (llamad
 En el caso, por ejemplo, de la especificación "Color" que es común a todo el sitio, es recomendable crear una especificación por cada departamento. No es recomendable nunca crear una especificación sobre la raíz.
 {% endhint %}
 
-Para crear una especificación de producto en Camisas por ejemplo, hacemos click allí  y luego en el desplegable de la derecha seleccionamos "Campo (producto)". En el caso que lo que se desee sea crear una especificación de SKU, deberíamos clickear sobre "Campo (SKU)".<br>
+Para crear una especificación de producto en medias por ejemplo, hacemos click en medias y luego en el desplegable de la derecha seleccionamos "Campo (producto)". En el caso que lo que se desee sea crear una especificación de SKU, deberíamos clickear sobre "Campo (SKU)".
 
-<figure><img src="../.gitbook/assets/6 (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/9 (1).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Si al querer ingresar a las especificaciones te devuelve a la vista de categorías, es normal, es un mal funcionamiento de VTEX. Simplemente vuelve a intentar.
@@ -67,7 +69,7 @@ Si al querer ingresar a las especificaciones te devuelve a la vista de categorí
 
 En el caso de tener especificaciones ya creadas en ese orden, podremos editarlas y verlas en el panel. Si lo que queremos es crear una nueva, simplemente debemos hacer click en "Nuevo campo".
 
-<figure><img src="../.gitbook/assets/7 (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/10 (1).png" alt=""><figcaption></figcaption></figure>
 
 En la próxima vista tendremos toda la información respecto de la configuración de la especificación de producto.
 
@@ -103,12 +105,12 @@ Una vez cargada la especificación, si es del tipo **"Combo"** o **"Checkbox"** 
 
 Para ello, vamos a la ventana de los campos de la categoría y en la flecha hacemos click en "Valores":<br>
 
-<figure><img src="../.gitbook/assets/8 (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/11 (1).png" alt=""><figcaption></figcaption></figure>
 
 Allí nos aparecerán los valores ya cargados, o ninguno si no hay ninguno cargado.\
 Para cargar nuevos valores, hacemos click en "**Nuevo valor**"
 
-<figure><img src="https://lh7-us.googleusercontent.com/KVvnQ_7TaRl0F2UChh4KJnFKljvmI9yDf7-7L6kD_Rbn_Wx3OaaGUqD_5EtacEUfarH1zjJSHkb84PlOVJWJzKMccr8PigXbYq0GbdNO83RIzqeWuX4JYsvETltCWXBn_qx4qIeXKbsRJKMMsCHXrn4" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/12.png" alt=""><figcaption></figcaption></figure>
 
 Cada fila que agreguemos será un valor nuevo, por lo que si necesitamos agregar, por ejemplo, diez colores distintos, no hace falta que lo hagamos uno a uno. Agregamos cada color separando por línea de esta forma:
 
@@ -120,21 +122,21 @@ De esta forma, se crearán esos 10 nuevos valores de forma distinta. Así, ya po
 
 ### **Carga manual**
 
-Para cargar de forma manual una especificación, debemos dirigirnos al producto o SKU que queremos cargar desde **Catálogo -> Productos y SKUs**, por ejemplo, el SKU con **ID 8**.<br>
+Para cargar de forma manual una especificación, debemos dirigirnos al producto o SKU que queremos cargar desde **Catálogo -> Productos y SKUs**, por ejemplo, el SKU con **ID 18525**.<br>
 
-<figure><img src="../.gitbook/assets/9 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/13 (1).png" alt=""><figcaption></figcaption></figure>
 
 Al ingresar al SKU, veremos arriba de todas las especificaciones creadas para este producto y los valores para asignar desde el desplegable:<br>
 
-<figure><img src="../.gitbook/assets/10 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/14 (1).png" alt=""><figcaption></figcaption></figure>
 
 En este caso, al ser ambas especificaciones del tipo **Combo**, nos aparecerá como de una única opción de selección. También, al ser obligatoria tendrá un asterisco y no nos dejará guardar el SKU hasta que ambas estén completas.<br>
 
-<figure><img src="../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/15.png" alt=""><figcaption></figcaption></figure>
 
 Si fueran del tipo checkbox, las especificaciones se verían de esta forma:
 
-<figure><img src="../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (166).png" alt=""><figcaption></figcaption></figure>
 
 Una vez terminada la configuración de las especificaciones en el producto o SKU, simplemente se debe guardar y estará listo.
 
@@ -146,25 +148,25 @@ Para más información sobre todas las cargas masivas, es recomendable revisar p
 
 La carga masiva se hace directamente desde el módulo de Importación/Exportación. Para ello habrá dos pestañas, según lo que tengamos que modificar, que serán Especificaciones de Producto o Especificaciones de SKU:<br>
 
-<figure><img src="../.gitbook/assets/6 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/16.png" alt=""><figcaption></figcaption></figure>
 
 En este caso lo haremos con las especificaciones del SKU ya que no hay cargadas especificaciones de producto, pero el modo de trabajo es exactamente el mismo, lo único que cambiará son los campos que nos salgan para completar.
 
-Suponiendo que necesitamos realizar la asignación en Sale.&#x20;
+Suponiendo que necesitamos realizar la asignación en Baño.&#x20;
 
-Simplemente damos click derecho sobre ese departamento, y le damos a "**Exportar**". <br>
+Simplemente damos click derecho sobre ese departamento, y le damos a "**Exportar**".<br>
 
-<figure><img src="../.gitbook/assets/11 (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/17.png" alt=""><figcaption></figcaption></figure>
 
 Una vez terminada la exportación, la tendremos para descargar en el mismo administrador:
 
-<figure><img src="../.gitbook/assets/12 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/18.png" alt=""><figcaption></figcaption></figure>
 
-La descargamos y la abrimos, y tendremos la siguiente visión:
+La descargamos y la abrimos, y tendremos la siguiente visión:<br>
 
-<figure><img src="../.gitbook/assets/Captura de Pantalla 2024-02-03 a la(s) 17.32.26.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (88).png" alt=""><figcaption></figcaption></figure>
 
-* **Columna A, IDSKU**: Es el ID del SKU. Si notamos, están todos 2 veces, ya que es una línea por cada especificación que tengamos. Como tenemos 2 (talle y color) cada SKU saldrá dos veces, uno para talle y otro para color.
+* **Columna A, IDSKU**: Es el ID del SKU. Si notamos, están todos más de 1 vez, ya que es una línea por cada especificación que tengamos. Como tenemos 17 cada SKU saldrá 17 veces, uno por cada especificación.&#x20;
 * **Columna B, NombreSKU:** Por si no estamos familiarizados con el IdSKU o el Código de referencia, también tendremos el nombre del SKU.
 * **Columna D NombreCampo:** Nos indicará la especificación de que trata la línea, como son dos, hay dos por cada SKU, talle y color, y se van repitiendo por cada SKU en la categoría.
 * **Columna G, NombreValorCampo:** Es la lista de todos los valores válidos para la especificación, ya que se trata de campos del tipo Combo, por lo que ya están predefinidas.
@@ -173,7 +175,7 @@ La descargamos y la abrimos, y tendremos la siguiente visión:
 
 Entonces si quisiéramos asignar colores y talles, lo haríamos en la columna I teniendo en cuenta los valores de la columna G, y quedaría algo así:
 
-<figure><img src="../.gitbook/assets/Captura de Pantalla 2024-02-03 a la(s) 17.33.13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/19.png" alt=""><figcaption></figcaption></figure>
 
 En resumen, la única columna que debemos modificar en esta planilla será la columna I.
 
@@ -182,3 +184,5 @@ Una vez terminada la planilla, la guardamos y la subimos al importador.
 {% hint style="info" %}
 Para más información sobre todas las cargas masivas, es recomendable revisar primero el documento [**Importación/exportación.**](importacion-exportacion.md)
 {% endhint %}
+
+<br>

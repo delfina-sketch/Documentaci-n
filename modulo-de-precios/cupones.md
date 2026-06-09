@@ -17,6 +17,9 @@ layout:
     visible: true
   actions:
     visible: true
+metaLinks:
+  alternates:
+    - https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-precios/cupones
 ---
 
 # 💸 Cupones
@@ -29,14 +32,16 @@ Lo aconsejable en este punto es que **solo un grupo muy reducido de perfiles** c
 
 ## Cupones
 
-Para crear un cupón de descuento, es necesario dirigirse al módulo Promociones -> Cupones. \
+Para crear un cupón de descuento, es necesario dirigirse al módulo **Promociones > Cupones**. \
 Una vez allí, tendremos un listado de los cupones actuales y la opción de "Crear cupón". Le haremos click.
 
-<figure><img src="../.gitbook/assets/2 (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/5 (8).png" alt=""><figcaption></figcaption></figure>
+
+
 
 ## Uso del cupón y promociones asociadas
 
-<figure><img src="../.gitbook/assets/3 (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/3 (7).png" alt=""><figcaption></figcaption></figure>
 
 Desde esta sección podremos ver tanto la cantidad de veces que se utilizó este cupón, como la cantidad y las promociones que están asociadas a este cupón.
 
@@ -46,7 +51,7 @@ Para que el cupón funcione, sí o sí debe estar asociado a una promoción. Par
 
 ## General
 
-<figure><img src="../.gitbook/assets/4 (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/4 (8).png" alt=""><figcaption></figcaption></figure>
 
 En las configuraciones generales, tendremos en principio el código del cupón. Este código será el que tenga que ingresar el cliente, por lo que debe reflejar la intención del cupón. En el caso de generarse cupones en lote, será el prefijo de todos los códigos.
 
@@ -65,7 +70,7 @@ Al habilitar restricciones, estaremos limitando el uso de cada cupón.
 
 Al habilitar restricciones, estaremos limitando el uso de cada cupón. <br>
 
-<figure><img src="../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="danger" %}
 Si se generan cupones en lote, la restricción aplica a cada subcupón de forma individual. Esto quiere decir que, si generamos 5 cupones en lote y asignamos una restricción de 2 usos máximos, cada cupón se podrá usar 2 veces, dando un total de 10 usos (Por ejemplo: 5 cupones X cada 2 usos = 10 total // 5 x 2 = 10).
@@ -89,27 +94,27 @@ Si la promoción ya existe, vamos directamente a la promoción y asignamos el mi
 
 Al ir a la promoción y asignar el mismo UTM y tipo (no confundir UTM source y UTM campaign) ya nos dará la lista de códigos a las que aplica:<br>
 
-<figure><img src="../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
 
 ### Crear promoción en base al cupón
 
-Si no tenemos la promoción creada, desde el recuadro "-- promociones asociadas" podremos directamente crear la promoción:
+Si no tenemos la promoción creada, desde el recuadro "-- promociones asociadas" podremos directamente crear la promoción:<br>
 
-<figure><img src="../.gitbook/assets/5 (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/5 (5).png" alt=""><figcaption></figcaption></figure>
 
 Desde esta misma opción podremos crear directamente la promoción en base a nuestras necesidades para ese cupón especifico:
 
-<figure><img src="../.gitbook/assets/6 (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/6 (5).png" alt=""><figcaption></figcaption></figure>
 
 ### Crear cupón en base a la promoción
 
-Si ya tenemos la promoción pero aún no tenemos el cupón, desde la misma pantalla de Promociones podremos crear un cupón en base a la UTM seleccionada.
+Si ya tenemos la promoción pero aún no tenemos el cupón, desde la misma pantalla de Promociones podremos crear un cupón en base a la UTM seleccionada.<br>
 
 <figure><img src="../.gitbook/assets/7 (6).png" alt=""><figcaption></figcaption></figure>
 
 De esta forma nos llevará directamente a la creación del cupón en base al UTM o los UTMs seleccionados en la configuración de la promoción.
 
-<figure><img src="../.gitbook/assets/image (96).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (184).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Es posible utilizar en un cupón un utm source y un utm campaign al mismo tiempo.&#x20;

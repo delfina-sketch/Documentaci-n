@@ -2,6 +2,10 @@
 description: >-
   Documentación para la correcta utilización del site editor y todos sus
   componentes
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/site-editor
 ---
 
 # 💻 Site Editor
@@ -22,11 +26,11 @@ El manejo del contenido se administra en Bloques, que son como secciones o parte
 Una cuestión importante a considerar, es que desde el Site Editor no podemos agregar bloques. Únicamente sirve para editar lo que ya está agregado por código.
 {% endhint %}
 
-Entonces, para ir al Site Editor, nos dirigiremos al módulo "Storefront" y haremos click en Site Editor.<br>
+Entonces, para ir al Site Editor, nos dirigiremos al módulo "Storefront" y haremos click en Site Editor.
 
-<figure><img src="../.gitbook/assets/1 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/1 (17).png" alt=""><figcaption></figcaption></figure>
 
 Ni bien entramos, veremos una previsualización de cómo se ve actualmente nuestra tienda. Lo ventajoso de trabajar desde el Site Editor es que podremos ver en tiempo real (incluso antes de que impacte en la tienda) cómo se ven los cambios que estamos aplicando.<br>
 
-<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (193).png" alt=""><figcaption></figcaption></figure>
 

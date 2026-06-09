@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/uso-del-site-editor/programar-cambios
+---
+
 # Programar cambios
 
 ## ¿Qué son las versiones de contenido?
@@ -10,26 +17,26 @@ Con la función Versiones, puedes crear, programar y probar diferentes contenido
 
 Esta documentación se desprende de la documentación [**Site Editor**](../site-editor.md), por lo que es recomendable primero leer dicha documentación y posteriormente referirse a la documentación de programación de cambios.
 
-Una vez ya se está en el site editor, es necesario localizar el bloque que se desee programar. Por ejemplo, en este caso tomaremos el **Carrusel principal de la home > Lista de banner.**
+Una vez ya se está en el site editor, es necesario localizar el bloque que se desee programar. Por ejemplo, en este caso tomaremos el Banner principal de la home. <br>
 
-<figure><img src="../../.gitbook/assets/11 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/9.png" alt=""><figcaption></figcaption></figure>
 
 Al hacer click sobre el bloque a editar, hay una sección en la parte superior derecha que indica VERSIONES. Le damos click.<br>
 
-<figure><img src="../../.gitbook/assets/12 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/10.png" alt=""><figcaption></figcaption></figure>
 
 Al hacerle click, VTEX mostrará todas las versiones que existen de ese mismo bloque. En este caso, hay una única versión que indica algunas características VITALES de la versión:<br>
 
-<figure><img src="../../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (64).png" alt=""><figcaption></figcaption></figure>
 
 * **ACTIVO:** Significa que es la versión que está visible en el sitio actualmente, esa versión es la que todos los usuarios que navegan el sitio están viendo.
-* **Contenido sin título:** En caso  de que la versión tenga un título, se mostrará aquí. Simplemente es una nomenclatura para poder identificarla. Es administrable y puede ser cambiado a gusto por el administrador, y no es visible por el usuario.
+* **Contenido sin título:** En caso de que la versión tenga un título, se mostrará aquí. Simplemente es una nomenclatura para poder identificarla. Es administrable y puede ser cambiado a gusto por el administrador, y no es visible por el usuario.
 * **Guardado en el template:** Esto quiere decir que este cambio está guardado en la plantilla de esa página. En el caso de la home no tiene mucho sentido ya que sólo hay una única página utilizando la plantilla y es la home, pero en el caso del menú por ejemplo, se podría hacer una versión sólo para una URL. Por el contrario, si se quiere versionar algo en el menú para todo el sitio, debería ser en la plantilla del menú y no en la URL. Ya se verá a profundidad en la edición de versiones, pero es importante este dato para que podamos ver a simple vista qué versión afecta al template y cual no (si no está guardado en el template no dirá nada).
-* **Creado por farmrio.store-theme:** Esto indica que es la versión ORIGINAL de ese bloque. Ello significa que esa versión puede ser modificada o pueden ser creadas otras versiones, pero esa versión original no puede ser borrada, sólo restaurada. Ya retomaremos este tema a profundidad también cuando hayamos creado una versión, pero es importante para saber que esta versión no se podrá borrar y es la original de ese bloque.
+* **Creado por arredo.theme:** Esto indica que es la versión ORIGINAL de ese bloque. Ello significa que esa versión puede ser modificada o pueden ser creadas otras versiones, pero esa versión original no puede ser borrada, sólo restaurada. Ya retomaremos este tema a profundidad también cuando hayamos creado una versión, pero es importante para saber que esta versión no se podrá borrar y es la original de ese bloque.
 
 Ahora, para crear una nueva versión, se debe dar click a **Nueva versión.**<br>
 
-<figure><img src="../../.gitbook/assets/13 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/11.png" alt=""><figcaption></figcaption></figure>
 
 Al crear una nueva versión, tendremos los mismos campos que en el bloque original, con la salvedad de que habrá un apartado adicional que se llama **Visibilidad**.
 
@@ -58,11 +65,11 @@ En el caso de este primer ejemplo, al tratarse de una modificación hecha en la 
 
 Una vez guardemos la versión, podremos observar las dos versiones que están configuradas para ese bloque. <br>
 
-<figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (65).png" alt=""><figcaption></figcaption></figure>
 
-En el caso de que la versión no deba ser publicada o por cualquier razón se quiera eliminar, en los tres puntos es posible hacer click en ELIMINAR, opción que como ya establecimos, no tiene la versión original ya que la versión original no puede eliminarse, sólo restablecerse al contenido predeterminado del bloque (el mismo que sale por defecto al crear una nueva versión).<br>
+En el caso de que la versión no deba ser publicada o por cualquier razón se quiera eliminar, en los tres puntos es posible hacer click en ELIMINAR, opción que como ya establecimos, no tiene la versión original ya que la versión original no puede eliminarse, sólo restablecerse al contenido predeterminado del bloque (el mismo que sale por defecto al crear una nueva versión).
 
-<figure><img src="../../.gitbook/assets/14 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/13.png" alt=""><figcaption></figcaption></figure>
 
 ### **Consideraciones**
 

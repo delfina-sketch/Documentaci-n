@@ -19,19 +19,16 @@
 * [💻 Site Editor](administracion-del-front-del-sitio/site-editor.md)
 * [💻 Elementos del Site Editor](administracion-del-front-del-sitio/elementos-del-site-editor.md)
 * [💻 Uso del Site Editor](administracion-del-front-del-sitio/uso-del-site-editor/README.md)
-  * [Pre-header dinámico](administracion-del-front-del-sitio/uso-del-site-editor/pre-header-dinamico.md)
   * [Banner principal - Home](administracion-del-front-del-sitio/uso-del-site-editor/banner-principal-home.md)
-  * [Carrusel de productos - Home](administracion-del-front-del-sitio/uso-del-site-editor/carrusel-de-productos-home.md)
-  * [Carrusel de categorías](administracion-del-front-del-sitio/uso-del-site-editor/carrusel-de-categorias.md)
+  * [Cintillo de promociones - Home](administracion-del-front-del-sitio/uso-del-site-editor/cintillo-de-promociones-home.md)
+  * [Bloque de carruseles de banner](administracion-del-front-del-sitio/uso-del-site-editor/bloque-de-carruseles-de-banner.md)
+  * [Carruseles Connectif](administracion-del-front-del-sitio/uso-del-site-editor/carruseles-connectif.md)
+  * [Facilitadores](administracion-del-front-del-sitio/uso-del-site-editor/facilitadores.md)
   * [Programar cambios](administracion-del-front-del-sitio/uso-del-site-editor/programar-cambios.md)
-  * [Banner de categorías (top banner)](administracion-del-front-del-sitio/uso-del-site-editor/banner-de-categorias-top-banner.md)
   * [Administrar estáticas](administracion-del-front-del-sitio/uso-del-site-editor/administrar-estaticas.md)
-  * [Newsletter suscripción](administracion-del-front-del-sitio/uso-del-site-editor/newsletter-suscripcion.md)
   * [Resumen](administracion-del-front-del-sitio/uso-del-site-editor/resumen.md)
 * [💻 Puntos de recogida](administracion-del-front-del-sitio/puntos-de-recogida.md)
-* [💻 Tamaño de imágenes](administracion-del-front-del-sitio/tamano-de-imagenes/README.md)
-  * [💻 Tamaños desktop](administracion-del-front-del-sitio/tamano-de-imagenes/tamanos-desktop.md)
-  * [💻 Tamaños mobile](administracion-del-front-del-sitio/tamano-de-imagenes/tamanos-mobile.md)
+* [💻 Tamaño de imágenes](administracion-del-front-del-sitio/tamano-de-imagenes.md)
 
 ## Módulo de PEDIDOS
 
@@ -44,6 +41,7 @@
 ## Módulo de PRECIOS
 
 * [💸 Precios](modulo-de-precios/precios.md)
+* [💸 Gift Card](modulo-de-precios/gift-card.md)
 * [💸 Promociones](modulo-de-precios/promociones.md)
 * [💸 Cupones](modulo-de-precios/cupones.md)
 
@@ -52,28 +50,55 @@
 * [📦 Logística](modulo-de-logistica/logistica.md)
 * [📦 Planilla de costos y tiempos](modulo-de-logistica/planilla-de-costos-y-tiempos.md)
 
+## CONFIGURACIÓN DE LA TIENDA
+
+* [🔧 Pagos](configuracion-de-la-tienda/pagos.md)
+* [🔧 Proveedores](configuracion-de-la-tienda/proveedores.md)
+* [🔧 Carteras digitales](configuracion-de-la-tienda/carteras-digitales.md)
+* [🔧 Antifraude](configuracion-de-la-tienda/antifraude.md)
+* [🔧 Condiciones comerciales](configuracion-de-la-tienda/condiciones-comerciales.md)
+* [🔧 Diferencias entre métodos de pago y condiciones de pago](configuracion-de-la-tienda/diferencias-entre-metodos-de-pago-y-condiciones-de-pago.md)
+* [🔧 Condiciones de pago](configuracion-de-la-tienda/condiciones-de-pago.md)
+
 ## COMPONENTES CUSTOM by Pow.
 
 * [📌 Componentes custom](componentes-custom-by-pow./componentes-custom.md)
-* [📌 Home y cross-sitio](componentes-custom-by-pow./home-y-cross-sitio/README.md)
-  * [📌 Pre-Header Dinámico](componentes-custom-by-pow./home-y-cross-sitio/pre-header-dinamico.md)
-  * [📌 Cucardas auto-administrables](componentes-custom-by-pow./home-y-cross-sitio/cucardas-auto-administrables.md)
-  * [📌 Menú 100% autoadministrable](componentes-custom-by-pow./home-y-cross-sitio/menu-100-autoadministrable.md)
-* [📌 Sábana de producto](componentes-custom-by-pow./sabana-de-producto/README.md)
-  * [📌 Categorías en sábana](componentes-custom-by-pow./sabana-de-producto/categorias-en-sabana.md)
-  * [📌 Banner en sábana de producto](componentes-custom-by-pow./sabana-de-producto/banner-en-sabana-de-producto.md)
-  * [📌 Agrupar colores para filtros](componentes-custom-by-pow./sabana-de-producto/agrupar-colores-para-filtros.md)
-  * [📌 Contenido SEO](componentes-custom-by-pow./sabana-de-producto/contenido-seo.md)
-* [📌 Ficha de producto](componentes-custom-by-pow./ficha-de-producto/README.md)
-  * [📌 Calculador de cuotas en ficha](componentes-custom-by-pow./ficha-de-producto/calculador-de-cuotas-en-ficha.md)
-  * [📌 Guía de Talles](componentes-custom-by-pow./ficha-de-producto/guia-de-talles.md)
-  * [📌 Carrusel de productos (NUEVO)](componentes-custom-by-pow./ficha-de-producto/carrusel-de-productos-nuevo.md)
-* [📌 Carrito y checkout](componentes-custom-by-pow./carrito-y-checkout/README.md)
-  * [📌 Checkout customizado](componentes-custom-by-pow./carrito-y-checkout/checkout-customizado.md)
-* [📌 Landings especiales](componentes-custom-by-pow./landings-especiales/README.md)
-  * [📌 Landing sobre nosotros](componentes-custom-by-pow./landings-especiales/landing-sobre-nosotros.md)
-* [📌 Configuración](componentes-custom-by-pow./configuracion/README.md)
-  * [📌 Stock de seguridad por SKU](componentes-custom-by-pow./configuracion/stock-de-seguridad-por-sku.md)
+* [📌 HOME y CROSS SITIO](componentes-custom-by-pow./home-y-cross-sitio/README.md)
+  * [📌 Pre-header dinámico](componentes-custom-by-pow./home-y-cross-sitio/pre-header-dinamico.md)
+  * [📌 Productos sugeridos en buscador](componentes-custom-by-pow./home-y-cross-sitio/productos-sugeridos-en-buscador.md)
+  * [📌 Megamenú autoadministrable](componentes-custom-by-pow./home-y-cross-sitio/megamenu-autoadministrable.md)
+  * [📌 Medición de interacciones con el menú](componentes-custom-by-pow./home-y-cross-sitio/medicion-de-interacciones-con-el-menu.md)
+  * [📌 Ofertas de hoy](componentes-custom-by-pow./home-y-cross-sitio/ofertas-de-hoy.md)
+  * [📌 Shop the room](componentes-custom-by-pow./home-y-cross-sitio/shop-the-room.md)
+  * [📌 App de cucardas autoadministrable](componentes-custom-by-pow./home-y-cross-sitio/app-de-cucardas-autoadministrable.md)
+  * [📌 Contador en home y landing transaccional](componentes-custom-by-pow./home-y-cross-sitio/contador-en-home-y-landing-transaccional.md)
+  * [📌 Administrar estilos burbuja Notchatbot](componentes-custom-by-pow./home-y-cross-sitio/administrar-estilos-burbuja-notchatbot.md)
+  * [📌 Footer](componentes-custom-by-pow./home-y-cross-sitio/footer.md)
+* [📌 PLP](componentes-custom-by-pow./plp/README.md)
+  * [📌 PLP Hero - Top banner + Texto SEO](componentes-custom-by-pow./plp/plp-hero-top-banner-+-texto-seo.md)
+  * [📌 Banner sticky](componentes-custom-by-pow./plp/banner-sticky.md)
+  * [📌 Carga de H2 en PLP](componentes-custom-by-pow./plp/carga-de-h2-en-plp.md)
+  * [📌 Carrusel subcategorías](componentes-custom-by-pow./plp/carrusel-subcategorias.md)
+  * [📌 Texto SEO por categoría](componentes-custom-by-pow./plp/texto-seo-por-categoria.md)
+  * [📌 App: Orden de productos en PLP por puntuación](componentes-custom-by-pow./plp/app-orden-de-productos-en-plp-por-puntuacion.md)
+  * [📌 Calculador de cuotas](componentes-custom-by-pow./plp/calculador-de-cuotas.md)
+  * [📌 Configurar filtro "ordenar por" en PLP](componentes-custom-by-pow./plp/configurar-filtro-ordenar-por-en-plp.md)
+* [📌 PDP](componentes-custom-by-pow./pdp/README.md)
+  * [📌 Comprar juntos](componentes-custom-by-pow./pdp/comprar-juntos.md)
+  * [📌 App de promociones bancarias](componentes-custom-by-pow./pdp/app-de-promociones-bancarias.md)
+  * [📌 Encendido y apagado de carruseles Connectif](componentes-custom-by-pow./pdp/encendido-y-apagado-de-carruseles-connectif.md)
+  * [📌 Calculador de cuotas](componentes-custom-by-pow./pdp/calculador-de-cuotas.md)
+  * [📌 Carga de iconos de especificaciones](componentes-custom-by-pow./pdp/carga-de-iconos-de-especificaciones.md)
+* [📌 CARRITO Y CHECKOUT](componentes-custom-by-pow./carrito-y-checkout/README.md)
+  * [📌 Colección de productos recomendados en carrito](componentes-custom-by-pow./carrito-y-checkout/coleccion-de-productos-recomendados-en-carrito.md)
+  * [📌 Colección de productos en carrito desplegable (vacío)](componentes-custom-by-pow./carrito-y-checkout/coleccion-de-productos-en-carrito-desplegable-vacio.md)
+  * [📌 Cálculo de envío gratis](componentes-custom-by-pow./carrito-y-checkout/calculo-de-envio-gratis.md)
+  * [📌 Checkout custom](componentes-custom-by-pow./carrito-y-checkout/checkout-custom.md)
+  * [📌 Administrar leyendas en métodos de pago del checkout](componentes-custom-by-pow./carrito-y-checkout/administrar-leyendas-en-metodos-de-pago-del-checkout.md)
+* [📌 LANDINGS CUSTOM](componentes-custom-by-pow./landings-custom/README.md)
+  * [📌 Landing transaccional](componentes-custom-by-pow./landings-custom/landing-transaccional.md)
+  * [📌 Landing especial (Disney)](componentes-custom-by-pow./landings-custom/landing-especial-disney.md)
+  * [📌 Landing de promociones bancarias](componentes-custom-by-pow./landings-custom/landing-de-promociones-bancarias.md)
 
 ## INTEGRACIONES
 
@@ -87,4 +112,4 @@
 
 ***
 
-* [WikiPow](wikipow.md)
+* [SITE DEL CLIENTE](site-del-cliente.md)

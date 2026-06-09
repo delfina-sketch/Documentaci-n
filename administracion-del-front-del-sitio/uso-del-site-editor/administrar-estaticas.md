@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/uso-del-site-editor/administrar-estaticas
+---
+
 # Administrar estáticas
 
 {% hint style="success" %}
@@ -13,9 +20,9 @@ De forma que, dependiendo de la tarea que requieras hacer, podrías empezar la d
 
 ## Crear una página nueva&#x20;
 
-Para crear una página nueva es necesario dirigirse, dentro del administrador, a la sección **Storefront -> Páginas.** Dentro del módulo de páginas, se debe dar click al botón **Crear nueva**.<br>
+Para crear una página nueva es necesario dirigirse, dentro del administrador, a la sección **Storefront -> Páginas.** Dentro del módulo de páginas, se debe dar click al botón **Crear nueva**.
 
-<figure><img src="../../.gitbook/assets/20.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/14.png" alt=""><figcaption></figcaption></figure>
 
 Ese botón habilitará la siguiente ventana:
 
@@ -27,7 +34,7 @@ Ese botón habilitará la siguiente ventana:
 * **Requiere autenticación**: Por defecto dejarlo desactivado.
 * **Descripción**: Permite agregar una descripción a la página que aparecerá en los resultados de los motores de búsqueda.
 * **Palabras clave**: Palabras o temas que definen el contenido de la página, ayudando con el SEO.
-* <mark style="background-color:blue;">**Templates:**</mark> Para páginas estáticas, debe elegirse **específicamente el template que quiera utilizarse.** Esta es la plantilla que le dará el estilo de **página estática** a esta nueva página.
+* <mark style="background-color:blue;">**Templates:**</mark> Para páginas estáticas, debe elegirse **específicamente el template llamado XXXXX** Esta es la plantilla que le dará el estilo de **página estática** a esta nueva página.
 
 Los campos <mark style="background-color:blue;">sombreados en azul</mark> **son obligatorios**.
 
@@ -37,13 +44,11 @@ Hecho esto, ya está creada la página y se puede proceder con el siguiente paso
 
 ## Editar una página ya existente
 
-Cuando la página ya está creada, ya se puede utilizar el site editor para personalizar toda la información necesaria. Para ello, acudimos directamente a la URL de la página que se desea editar, en este caso, para el ejemplo de la documentación utilizaremos la URL de la página About us, `/`about-us.
+Cuando la página ya está creada, ya se puede utilizar el site editor para personalizar toda la información necesaria. Para ello, acudimos directamente a la URL de la página que se desea editar, en este caso, para el ejemplo de la documentación utilizaremos la URL de la página About as, `/`about-us.<br>
 
-Hay un único bloque en el que se editará y plasmará todo el texto, y es el que se encuentra en el bloque de Fila, llamado Texto RTF.<br>
+<figure><img src="../../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/21.png" alt=""><figcaption></figcaption></figure>
-
-Este bloque es sólo un bloque de texto, pero tiene múltiples posibilidades de dar formato, con los siguientes caracteres de formato:
+En caso de contar con único bloque llamado Texto RTF se podrá editar teniendo en cuentas las particularidades que se mencionan a continuación:
 
 * Título principal: `# + espacio + texto` (Es un numeral, un espacio y el texto del título).
 * Título secundario: `## + espacio + texto` (Es 2 numerales, un espacio y el texto del título).&#x20;

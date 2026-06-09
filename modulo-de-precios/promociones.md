@@ -17,6 +17,10 @@ layout:
     visible: true
   actions:
     visible: true
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-precios/promociones
 ---
 
 # 💸 Promociones
@@ -31,7 +35,7 @@ Lo aconsejable en este punto es que **solo un grupo muy reducido de perfiles** c
 
 Este módulo es administrable desde la sección con su mismo nombre, **Promociones.**<br>
 
-<figure><img src="../.gitbook/assets/1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
 
 ### Crear promoción
 
@@ -58,61 +62,59 @@ Le damos click a **Crear promoción** y elegimos **Regular**, ya que es la promo
     * **Hora inicio y fin:** Se debe asignar hora de inicio y de fin.&#x20;
     * **Utilizar configuración de recurrencia:** Permite que la promoción se active únicamente en días específicos u horarios específicos recurrentes. Ejemplo, que se active sólo los lunes y martes, o que se active de 17 a 18.
 
-    <figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
 * **Origen del pedido:** Se debe elegir entre las opciones: **Mi tienda (marketplace) o Tiendas de terceros (fulfillment)**
 * **Políticas comerciales:** Se puede elegir para que aplique a Todas o sumar un condicional para incluir o excluir alguna.&#x20;
 * **Sellers:** Se puede elegir para que aplique a Todas o sumar un condicional para incluir o excluir alguno.&#x20;
 
-<figure><img src="../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
 
 * **Regular:**
   *   **Si el cliente compra:** Se deben configurar los SKUs a los que aplica la promoción. Esta configuración se puede realizar para que aplique a todos los items de la tienda o también se puede configurar por SKUs específicos, Productos, Colecciones, Categorías o Marcas.
 
-      <figure><img src="../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
 
 
 
-      <figure><img src="../.gitbook/assets/image (85).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
 
   *   **El cliente se lleva:** Se debe configurar el beneficio que recibirá el cliente para esta promoción. Se puede elegir entre Descuento, Envío, Precio máximo, Regalo, Valor de fidelidad o Tabla de precios promocionales&#x20;
 
-      <figure><img src="../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
 
       \
       Al ingresar por alguna de las opciones, nos mostrará las opciones para cada caso:<br>
 
-      <figure><img src="../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
 
 
 *   **Condiciones:** Se deben definir las condiciones para aplicar dicha promoción. Se puede elegir entre Afiliados, Clúster de clientes, Medio de pago, Número de BIN de la tarjeta, Número de cuotas, Parámetro de UTM, Pedido de suscripción, Precio de lista, Precio del item, Sólo en la primera compra, Tags de marketing, Tipo de envío, Ubicación del envío, UTMI o Valor del pedido.<br>
 
-    <figure><img src="../.gitbook/assets/image (88).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
 
 
 *   **Restricciones:** Se podrán configurar limitaciones para el uso de la promoción. Se puede elegir  la cantidad de usos entre: Limitar el uso de las promociones en la tienda o Limitar el uso de la promoción por cliente.<br>
 
-    <figure><img src="../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
 
 *   **Acumulación y competencia:** Permite definir los comportamientos de acumulación y competencia de la promoción. Se puede elegir entre: Permitir acumular con otras promociones o Permitir acumular con precios manuales. <br>
 
-    <figure><img src="../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
 
 
 *   **Storefront:** Permitir destacar la promoción en los productos. \
     Recomendamos no utilizar esta opción si se utiliza el componente de cucardas autoadministrables de POW.&#x20;
 
-    <figure><img src="../.gitbook/assets/image (91).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
 
 
 
 Al finalizar la carga de la promoción, se debe hacer click en Crear para que la promoción quede guardada y aplicada.&#x20;
 
-<figure><img src="../.gitbook/assets/image (92).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (111).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Ante cualquier consulta, consultar al equipo de Pow.
 {% endhint %}
-
-<br>

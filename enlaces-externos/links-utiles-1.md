@@ -17,6 +17,10 @@ layout:
     visible: true
   actions:
     visible: true
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/enlaces-externos/links-utiles-1
 ---
 
 # 🔗 Links útiles

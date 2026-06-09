@@ -1,10 +1,17 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/puntos-de-recogida
+---
+
 # 💻 Puntos de recogida
 
 ## Nueva sucursal
 
-Para agregar, modificar o sacar sucursales, es necesario dirigirnos al Admin e ingresar a la sección **Envío > Puntos de recogida.**<br>
+Para agregar, modificar o sacar sucursales, es necesario dirigirnos al Admin e ingresar a la sección **Envío -> Puntos de recogida.**
 
-<figure><img src="../.gitbook/assets/23.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/7 (7).png" alt=""><figcaption></figcaption></figure>
 
 De este modo, tendremos dos formas posibles de agregar una sucursal, de forma manual o masiva.
 
@@ -12,11 +19,11 @@ De este modo, tendremos dos formas posibles de agregar una sucursal, de forma ma
 
 Para agregar una sucursal manualmente, debemos hacer click en **"**+ AGREGAR PUNTO DE RECOGIDA".<br>
 
-<figure><img src="../.gitbook/assets/24.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/8 (6).png" alt=""><figcaption></figcaption></figure>
 
 Ese botón nos llevará directamente a la siguiente ventana, en la que haremos toda la configuración del punto de recogida:
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/puntos3.png" alt=""><figcaption></figcaption></figure>
 
 **Nombre:**  Colocaremos el nombre que queremos que sea visible para los clientes a la hora de ver sucursales. Por ejemplo, Palermo.
 
@@ -47,7 +54,7 @@ Cabe mencionar que sólo podemos asignar tres tags a cada punto de recogida, por
 
 VTEX no permite poder habilitar distintos horarios de apertura. Por ejemplo, locales que cierren al mediodía para almorzar. En esos casos, lo mejor será aclarar en instrucciones que podría no estar abierto de determinada a determinada hora.
 
-<figure><img src="../.gitbook/assets/image (55).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure>
 
 Finalmente, tendremos la opción de asignar una excepción o feriado en el que este punto no estará activo. Para ello se selecciona el día y la franja horaria.
 
@@ -57,19 +64,21 @@ Finalmente, tendremos la opción de asignar una excepción o feriado en el que e
 Si tildamos un día como abierto y no ponemos horario, VTEX interpretará que estará abierto todo el día. Lo mismo sucede con las excepciones, si asignamos una excepción y no le ponemos horario, VTEX tomará como que estará cerrado todo el día.
 {% endhint %}
 
+
+
 ### Sumar sucursal masivamente
 
-Para poder agregar una sucursal de forma masiva, debemos hacer click en "CARGAR UN XLS".
+Para poder agregar una sucursal de forma masiva, debemos hacer click en "CARGAR UN XLS"<br>
 
-<figure><img src="../.gitbook/assets/25.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/9 (4).png" alt=""><figcaption></figcaption></figure>
 
-Allí se abre un modal que nos permite subir un archivo o descargar la tabla de ejemplo. Optaremos primero por esta segunda opción. <br>
+Allí se abre un modal que nos permite subir un archivo o descargar la tabla de ejemplo. Optaremos primero por esta segunda opción.&#x20;
 
-<figure><img src="../.gitbook/assets/26.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/10 (4).png" alt=""><figcaption></figcaption></figure>
 
 La tabla se descarga con unos ejemplos que tendremos que borrar, y podremos comenzar a llenar con nuestros datos.
 
-<figure><img src="../.gitbook/assets/image (56).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (155).png" alt=""><figcaption></figcaption></figure>
 
 En cuanto a los campos por cargar, serán casi todos los mismos que cargamos manualmente. Nosotros mantendremos los mismos datos que usamos en la carga manual.
 
@@ -85,7 +94,7 @@ En cuanto a los campos por cargar, serán casi todos los mismos que cargamos man
 
 Por ahora, la planilla quedaría así:
 
-<figure><img src="../.gitbook/assets/image (58).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (157).png" alt=""><figcaption></figcaption></figure>
 
 Es importante seguir las instrucciones de Latitude y Longitude al pie de la letra, ya que, junto con ID, son los únicos campos que NO se pueden modificar una vez ya cargados en VTEX los puntos.
 
@@ -178,9 +187,8 @@ Así tendríamos nuestra ventana horaria configurada todos los días.
 
 Y así nos quedaría la última parte del Excel:
 
-<figure><img src="../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (159).png" alt=""><figcaption></figcaption></figure>
 
 Ahora deberíamos simplemente cargarla, y esperar que procese los nuevos puntos de recogida.
 
-<figure><img src="../.gitbook/assets/Captura de pantalla 2024-01-31 103500.png" alt=""><figcaption></figcaption></figure>
-
+<figure><img src="../.gitbook/assets/11 (5).png" alt=""><figcaption></figcaption></figure>

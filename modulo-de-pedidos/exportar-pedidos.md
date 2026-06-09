@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-pedidos/exportar-pedidos
+---
+
 # 🛒 Exportar pedidos
 
 ## Descripción
@@ -12,8 +19,10 @@ En el caso de querer realizar una exportación de pedidos, debemos dirigirnos al
 
 Allí, mediante los filtros, debemos marcar a VTEX exactamente qué órdenes queremos exportar:
 
-<figure><img src="../.gitbook/assets/12 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/14 (3).png" alt=""><figcaption></figcaption></figure>
+
+
 
 Una vez filtrados los pedidos que deseamos exportar, haremos click en "**Exportar**". De esta forma, todos los pedidos seleccionados nos llegarán a nuestro correo electrónico.
 
-<figure><img src="../.gitbook/assets/Captura de Pantalla 2024-02-05 a la(s) 17.34.39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>

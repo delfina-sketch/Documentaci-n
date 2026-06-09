@@ -1,8 +1,15 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-catalogo/categorias
+---
+
 # 👕 Categorías
 
-Antes de la creación de productos, es necesario tener registrado un árbol de categorías en donde ubicar dichos productos. Para ello, se debe ir al módulo **Catálogo -> Categorías.**<br>
+Antes de la creación de productos, es necesario tener registrado un árbol de categorías en donde ubicar dichos productos. Para ello, se debe ir al módulo **Catálogo -> Categorías.**
 
-<figure><img src="../.gitbook/assets/29.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/36 (1).png" alt=""><figcaption></figcaption></figure>
 
 Para poder crear un correcto árbol de categorías, es importante considerar hacer como máximo tres niveles, acorde a las recomendaciones de VTEX. Si bien no es obligatorio, es lo recomendado. Estos niveles corresponderán a:
 
@@ -23,28 +30,28 @@ Siguiendo estas consideraciones, el orden del árbol debería quedar, por ejempl
   * Categoría
 * Departamento
 
-Un buen ejemplo sería el siguiente:<br>
+Un buen ejemplo sería el siguiente:
 
-<figure><img src="../.gitbook/assets/30.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/37 (1).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Los números que aparecen antes de cada categoría son el ID de categoría. Estos se asignan por VTEX de forma automática, por lo que no se debe agregarlos al nombre de la categoría.
 
-**Por ejemplo:** El departamento Camisass tiene el ID 9. El nombre del Departamento es **"Camisas"**. El número 9 es un indicador de VTEX, no forma parte del nombre de categoría.\
-<img src="../.gitbook/assets/30 (1).png" alt="" data-size="original"><br>
+**Por ejemplo:** El departamento Baño tiene el ID 12. El nombre del Departamento es **"Baño"**. El número 12 es un indicador de VTEX, no forma parte del nombre de categoría.\
+![](../.gitbook/assets/38.png)
 {% endhint %}
 
 ## Crear categoría
 
 En el caso que se quiera crear un nuevo Departamento, es necesario hacer click sobre la categoría llamada **"Categorías"**. Esa es la categoría raíz o categoría madre. Si por otro lado se quiere crear una categoría o subcategoría, se debe hacer click en el departamento o en la categoría en que la nueva categoría vaya a estar anidada.
 
-Hecho eso, se mostrará una opción a la derecha. Se debe clickear en el desplegable **"Acciones"** y dar click a **"Incluir".**<br>
+Hecho eso, se mostrará una opción a la derecha. Se debe clickear en el desplegable **"Acciones"** y dar click a **"Incluir".**
 
-<figure><img src="../.gitbook/assets/31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/39.png" alt=""><figcaption></figcaption></figure>
 
-En la ventana de creación de categoría aparecerán los siguientes campos:<br>
+En la ventana de creación de categoría aparecerán los siguientes campos:
 
-<figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
 
 * **Nombre:** Será el nombre del departamento/categoría/subcategoría. Es visible y se verá en la URL de la categoría y en el título de la PLP.
 * **Palabras similares:** Sirve para indicar a VTEX palabras similares o sinónimos de la categoría.
@@ -64,9 +71,9 @@ Una vez completada toda la información necesaria, se le debe dar click a Guarda
 
 ## Editar categoría
 
-En caso que se desee editar una categoría ya creada, se le debe dar click a la categoría, y en el desplegable de la derecha se debe hacer click en **"Acciones"** y **"Editar"**.<br>
+En caso que se desee editar una categoría ya creada, se le debe dar click a la categoría, y en el desplegable de la derecha se debe hacer click en **"Acciones"** y **"Editar"**.
 
-<figure><img src="../.gitbook/assets/farmm.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/40.gif" alt=""><figcaption></figcaption></figure>
 
 Los campos a editar serán los mismos que al crear una categoría.
 

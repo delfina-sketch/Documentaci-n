@@ -1,28 +1,35 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-pedidos/informacion-del-pedido
+---
+
 # 🛒 Información del pedido
 
 ## Descripción
 
 Al ingresar al detalle de la orden, tendremos toda la información relacionada ordenada por distintos bloques.
 
-<figure><img src="../.gitbook/assets/image (80).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (195).png" alt=""><figcaption></figcaption></figure>
 
 ## Cliente y entrega
 
 Tendremos los principales datos del cliente: nombre, DNI, dirección, destinatario, correo, etcétera. De estos campos saldrán los datos para la factura y para el envío/retiro.
 
-<figure><img src="../.gitbook/assets/5 (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/6 (7).png" alt=""><figcaption></figcaption></figure>
 
 ## Valor total del pedido
 
-Es el detalle final de lo que pagó el cliente, contando impuestos, descuentos y envío.
+Es el detalle final de lo que pagó el cliente, contando impuestos, descuentos y envío.<br>
 
-<figure><img src="../.gitbook/assets/6 (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/7 (8).png" alt=""><figcaption></figcaption></figure>
 
 ## Pago
 
-En este bloque se disponibilizará toda la información relevante del pago: método de pago, cuotas, time-stamp del pago, ID y un hipervínculo para ver toda la información desde el módulo transacciones para ver toda la información respecto de la transacción.
+En este bloque se disponibilizará toda la información relevante del pago: método de pago, cuotas, time-stamp del pago, ID y un hipervínculo para ver toda la información desde el módulo transacciones para ver toda la información respecto de la transacción.<br>
 
-<figure><img src="../.gitbook/assets/7 (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/8 (7).png" alt=""><figcaption></figcaption></figure>
 
 ## Estado del pedido
 
@@ -32,21 +39,21 @@ Al ingresar un pedido, hay una serie de pasos por los que pasará y que hará qu
 Es importante que los pedidos no queden en instancias previas, y que lleguen al status final de cancelado o de facturado. Si no, al quedar abierto el pedido, podrían cancelarse o darse problemas con la orden. Por ello, es importante que todo pedido correcto sea marcado como facturado.
 {% endhint %}
 
-Desde la vista general, podemos observar el flujo simplificado del pedido:
+Desde la vista general, podemos observar el flujo simplificado del pedido:<br>
 
-<figure><img src="../.gitbook/assets/image (81).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (197).png" alt=""><figcaption></figcaption></figure>
 
-Ahora, si hacemos click en "Ver flujo completo", podremos observar la totalidad de los status y todo el flujo con sus únicos dos status finales:
+Ahora, si hacemos click en "Ver flujo completo", podremos observar la totalidad de los status y todo el flujo con sus únicos dos status finales:<br>
 
-<figure><img src="../.gitbook/assets/Captura de Pantalla 2024-02-05 a la(s) 10.28.30.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (196).png" alt=""><figcaption></figcaption></figure>
 
 El pedido, al estar aprobado y pasar la ventana de cancelación, pasará a "Listo para preparar". En ese momento viajará el pedido a Andreani (en caso de ser envío, si es retiro en sucursal no viajará a Andreani) y estará apto para preparar envío y facturar.
 
 Por último, para que la orden quede completada, es necesario adjuntar la factura de la compra. Desde alguno de los dos botones "Factura" se podrá adjuntar la misma.
 
-Lo correcto es que el producto se facture una vez esté preparado el envío, de esta forma se evitan inconvenientes con stock o reservas excesivas de stock que desencadenen en un stock negativo (cuando en realidad, físicamente podría haber exceso de stock, pero VTEX asume, al no estar facturadas las órdenes, que hay cierta cantidad de productos reservados aún no facturados).
+Lo correcto es que el producto se facture una vez esté preparado el envío, de esta forma se evitan inconvenientes con stock o reservas excesivas de stock que desencadenen en un stock negativo (cuando en realidad, físicamente podría haber exceso de stock, pero VTEX asume, al no estar facturadas las órdenes, que hay cierta cantidad de productos reservados aún no facturados).<br>
 
-<figure><img src="../.gitbook/assets/8 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/9 (5).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 Al no tener integración con ningún facturador, es esencial que los pedidos manualmente se marquen como facturados. Si no se marcan como facturados, los pedidos quedarían abiertos y podría generar inconvenientes.
@@ -60,7 +67,7 @@ También, es necesario que se facture el total de la orden para que pase la vali
 
 ## Facturación pendiente
 
-<figure><img src="../.gitbook/assets/9 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/10 (5).png" alt=""><figcaption></figcaption></figure>
 
 Desde esta sección podremos ver la totalidad de items de la orden, tanto para la factura como para el envío.
 
@@ -76,19 +83,19 @@ Tené en cuenta que este número no refleja el total a facturar, únicamente con
 
 ## Historial de pedidos
 
-Desde el historial de pedidos podremos ver **todo el historial de cambios** que sufrió el pedido desde su creación.
+Desde el historial de pedidos podremos ver **todo el historial de cambios** que sufrió el pedido desde su creación.<br>
 
-<figure><img src="../.gitbook/assets/Captura de Pantalla 2024-02-05 a la(s) 17.22.06.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (198).png" alt=""><figcaption></figcaption></figure>
 
 Además, podremos tener una vista de los correos transaccionales que le fueron enviados al cliente por esa orden.<br>
 
-<figure><img src="../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
 
 ## Comentarios
 
-Es posible dejar comentarios de la orden dentro de la misma, en el caso de que se necesite dejar asentado algo particular o para comunicar algo a cualquier otro colaborador que ingrese a la misma. **Este comentario es interno, por lo que el cliente no podrá verlo.**
+Es posible dejar comentarios de la orden dentro de la misma, en el caso de que se necesite dejar asentado algo particular o para comunicar algo a cualquier otro colaborador que ingrese a la misma. **Este comentario es interno, por lo que el cliente no podrá verlo.**<br>
 
-<figure><img src="../.gitbook/assets/10 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/11 (6).png" alt=""><figcaption></figcaption></figure>
 
 ## Cancelar pedido
 
@@ -98,15 +105,15 @@ En el caso que la orden se encuentre abierta, en la parte superior derecha tendr
 Esta acción es irreversible. Una vez que se canceló el pedido, no tendremos forma de dar marcha atrás. Si el cliente se arrepiente de la cancelación, deberá realizar la compra nuevamente.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/11 (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/12 (2).png" alt=""><figcaption></figcaption></figure>
 
 Una vez cancelado, el pedido no podrá ser preparado o facturado y no tendremos más acciones para poder realizar en VTEX.
 
 ## Factura
 
-Junto al botón de Cancelar pedido, tendremos el botón de Factura.
+Junto al botón de Cancelar pedido, tendremos el botón de Factura.<br>
 
-<figure><img src="../.gitbook/assets/8 (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/13 (4).png" alt=""><figcaption></figcaption></figure>
 
 Ese botón nos llevará a una ventana que nos dará tres opciones posibles:
 

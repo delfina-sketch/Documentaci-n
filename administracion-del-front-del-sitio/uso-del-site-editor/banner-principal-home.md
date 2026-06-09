@@ -1,30 +1,62 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/uso-del-site-editor/banner-principal
+---
+
 # Banner principal - Home
 
-Si, por ejemplo, deseamos editar el banner principal, ya con el mismo selector de bloque podríamos hacerlo sin problema porque es un elemento grande, que no está superpuesto a otra cosa. Pero también podemos encontrarlos en el componente **"Carrusel Principal - Above the Fold",** abriendo el bloque **Lista   banner**. \
-De una u otra forma, le hacemos click al bloque (también se puede clickear la flecha para desplegar todos los subelementos que puedan componer a ese bloque). <br>
+## Pasos para la configuración
 
-<figure><img src="../../.gitbook/assets/banner (1).gif" alt=""><figcaption></figcaption></figure>
+1. Ingresar a **Storefront > Site editor.**&#x20;
+2. Utilizar la herramienta del puntero y seleccionar el bloque del banner principal, o bien podemos buscar e ingresar al bloque llamado **Hero Slider - Banner principal home.**
 
-Aunque si quisiéramos hacerlo desde el selector de bloque, le damos click al selector y luego clickeamos el bloque que queremos editar:<br>
+<figure><img src="../../.gitbook/assets/Bannerprincip.gif" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/banner2.gif" alt=""><figcaption></figcaption></figure>
+3.  Al ingresar al bloque nos mostrará todos los banners que tengamos cargados y la opción para agregar más. **Recomendamos no cargar más de 3 o 4 banners.**<br>
 
-Este es el bloque de lista de imágenes, es de los más comunes ya que el cambio de banners se hace regularmente.
+    <figure><img src="../../.gitbook/assets/1 (1).png" alt=""><figcaption></figcaption></figure>
+4. Si ingresamos a editar uno de los banners cargados, podemos ver las opciones a configurar:
+   1. **Mostrar imagen:** Permite administrar si ese banner se mostrará (azul) o no (gris) en el bloque de desktop.&#x20;
+   2. **Mostrar en mobile:** Permite administrar si ese banner se mostrará (azul) o no (gris) en el bloque de mobile.&#x20;
+   3. **Identificador:** Se debe completar con el nombre con el que se identificará ese banner.&#x20;
+   4. **Tipo de contenido:** Se podrá elegir entre imagen o video dependiendo del tipo de archivo que queramos mostrar.&#x20;
+   5. **Título:** Si se completa el título, se mostrará encima de la imagen.&#x20;
+   6.  **Imagen desktop:** Se debe cargar la imagen que se visualizará en desktop.<br>
 
-El bloque nos mostrará todos los banners que tengamos, en este caso 2. Si quisiéramos eliminar uno, o agregar más, podríamos hacerlo sin ningún problema desde el botón **+Agregar**. \
-También podemos hacer drag & drop desde los 6 puntitos de la izquierda para cambiar el orden de preferencia (el de arriba siempre cargará primero y se irán sucediendo según el orden que tengan en la lista).
+       <figure><img src="../../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
+   7. **Imagen mobile:** Se debe cargar la imagen que se visualizará en mobile.
+   8. **ALT/Descripción:** Se debe completar con el texto descriptivo de la imagen.&#x20;
+   9. **URL de la ancla:** Se debe completar con la URL a la que redirigirá el banner al hacerle click.
+   10. **Target del ancla:** Se debe elegir entre "blank" para que la URL abra en una nueva pestaña o _"_&#x73;elf" para que la URL abra en la misma pestaña.&#x20;
+   11. **Carga de la imagen:** Se puede elegir entre "Lazy" (diferida) o "Eager" (inmediata).&#x20;
+   12. **Prioridad de la carga:** Se puede elegir entre "Auto", "Alto" y "Bajo".&#x20;
+   13. **Pre-cargar imagen:** Se puede activar o no esta opción para pre-cargar la imagen.&#x20;
+   14. **Activar analytics:** En caso de activar esta opción, se deben cargar las opciones de la promoción.<br>
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
 
-Si quisiéramos editar uno de ellos, le damos click y nos llevará a la ventana de ese banner en específico. Ahí mismo podremos ver de entrada lo que reparamos anteriormente: hay una imagen para desktop y otra para mobile.
+       1. **ID de promoción:** Se debe completar con el identificador único de la promoción para GA.
+       2. **Nombre de la promoción:** Se debe completar con el nombre descriptivo de la promoción.
+       3. **Posición de promoción:** Se debe completar con el identificador del bloque
+       4. **ID de producto:** Completar en caso que la promoción está asociada a un producto.
+       5.  **Nombre de producto:** Completar con el nombre del producto en caso que la promoción está asociada a un producto.<br>
 
-Los títulos y textos alternativos sirven muchas veces para SEO, y es interesante poder completarlos aunque no sean obligatorios.
+           <figure><img src="../../.gitbook/assets/image (75).png" alt=""><figcaption></figcaption></figure>
+   15. **Título:** Se deberá completar con el título que se visualizará en el banner de mobile.&#x20;
+   16. **Subtitulo:** Se deberá completar con el subtítulo que se visualizará en el banner de mobile.&#x20;
+   17. **Texto del botón:** Se deberá completar con el texto que se visualizará en el botón de la imagen en mobile.&#x20;
+   18. **Mostrar en mobile?:** En caso de activar esta opción, se mostrará el botón de "Ver más"
+   19. **URL del botón:** Se debe completar con la URL que redirigirá el botón.&#x20;
+   20. **Target del ancla?:** Se debe elegir entre "blank" para que la URL abra en una nueva pestaña o _"_&#x73;elf" para que la URL abra en la misma pestaña.&#x20;
+   21. **Legales:** Se podrá completar con las aclaraciones pertinentes de legales. <br>
 
-Nueva pestaña y nofollow por otro lado, se sugiere tenerlas apagadas cuando es un enlace a una página interna, por cuestión de SEO y buenas prácticas.
+       <figure><img src="../../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
+   22. **Etiqueta SEO del título:** Se podrá elegir entre H1, H2, H3, H4, párrafo o span.&#x20;
+   23. **Etiqueta SEO del subtítulo:** Se podrá elegir entre H2, H3, H4, párrafo o span.&#x20;
+   24. **Fecha de inicio:** Se deberá completar con la fecha de inicio de visualización del banner.
+   25. **Fecha de fin:** Se deberá completar con la fecha de finalización de visualización del banner.
+   26. **Días en que se repite:** Se deben elegir los días en los que se repetirá la visualización del banner entre las fechas seleccionadas. <br>
 
-El bloque de URL funciona de dos formas:
-
-* Enlace interno: Al igual que la barra de arriba del Site Editor, si nosotros ponemos directamente un slash "/", Site Editor concatenará lo que nosotros pongamos con el link de nuestra web. Entonces en el caso del ejemplo, el URL al que llevaría al hacer click sería "[https://farmrio.myvtex.com/vestidos](https://farmrio.myvtex.com/vestidos)".
-*   Enlace externo: Si agregamos todo un enlace SIN un slash "/" al principio, como por ejemplo "https://google.com" redireccionará directamente a ese enlace.<br>
-
-    <figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>

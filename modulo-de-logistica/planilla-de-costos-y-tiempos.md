@@ -17,29 +17,33 @@ layout:
     visible: true
   actions:
     visible: true
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-logistica/planilla-de-costos-y-tiempos
 ---
 
 # 📦 Planilla de costos y tiempos
 
-Para realizar la modificación de los costos de envío y tiempo de envío, debemos dirigirnos dentro del menú a la sección envío, al apartado Estrategia de envío.<br>
+Para realizar la modificación de los costos de envío y tiempo de envío, debemos dirigirnos dentro del menú a la sección envío, al apartado Estrategia de envío.
 
-<figure><img src="../.gitbook/assets/1 (16).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/1 (20).png" alt=""><figcaption></figcaption></figure>
 
-Dentro de estrategia de envío encontraremos las diferentes modalidades de envío configuradas en la plataforma. En este ejemplo tomaremos la llamada "Retiro en local" para mostrar el paso a paso.
+Dentro de estrategia de envío encontraremos las diferentes modalidades de envío configuradas en la plataforma. En este ejemplo tomaremos la llamada "Andreani a Sucursal" para mostrar el paso a paso.
 
-Deberemos clickear sobre los tres botones y luego en editar.
+Deberemos clickear sobre los tres botones y luego en editar.<br>
 
-<figure><img src="../.gitbook/assets/2 (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2 (15).png" alt=""><figcaption></figcaption></figure>
 
-Una vez dentro del método de envío deberemos ir a la sección Tarifas de envío y clickear en donde dice descargar tarifas en envío.
+Una vez dentro del método de envío deberemos ir a la sección Tarifas de envío y clickear en donde dice descargar tarifas en envío.<br>
 
-<figure><img src="../.gitbook/assets/3 (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/3 (12).png" alt=""><figcaption></figcaption></figure>
 
 Una vez realizado el paso anteriormente mencionado, nos estará llegando a nuestro mail una planilla con los costos de envíos que tenemos vigentes aperturado por CP y por peso.&#x20;
 
 Tendremos que proceder a descargar la planilla que se encuentra adjunta en el mail haciendo click en el texto "haz click aqu&#xED;**".**
 
-<figure><img src="../.gitbook/assets/4 (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Captura de pantalla 2024-02-05 170910.png" alt=""><figcaption></figcaption></figure>
 
 La planilla de costos se apertura por dos criterios: código postal (ZipCode columnas A y B) y peso (Weight columnas D y E).
 

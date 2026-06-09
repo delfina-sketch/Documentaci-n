@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-catalogo/indexacion
+---
+
 # 👕 Indexación
 
 {% hint style="danger" %}
@@ -12,27 +19,25 @@ Sin embargo, múltiples factores internos o externos pueden provocar que esta in
 
 ## Indexar un producto manualmente
 
-Para indexar un producto manualmente es necesario, primero, dirigirse al módulo de **Productos y SKUs** dentro de VTEX.
+Para indexar un producto manualmente es necesario, primero, dirigirse al módulo de Todos los productos dentro de VTEX.
 
-<figure><img src="../.gitbook/assets/32.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/41.png" alt=""><figcaption></figcaption></figure>
 
-Una vez allí, debemos buscar el producto interesado en reindexar. Supongamos que es la Remera V Amor el que tiene problemas y que no impacta correctamente su precio, sus imágenes, o que simplemente más allá de cumplir todos los requisitos, aún no aparece en el sitio luego de un día.
+Una vez allí, debemos buscar el producto interesado en reindexar. Supongamos que es el Toallón Guarda Margaritas el que tiene problemas y que no impacta correctamente su precio, sus imágenes, o que simplemente más allá de cumplir todos los requisitos, aún no aparece en el sitio luego de un día.
 
-En principio, es importante prestar atención la fecha de indexación. Esta fecha podemos visualizarla a simple vista desde la columna **Última actualización**<br>
+En principio, es importante prestar atención la fecha de indexación. Esta fecha podemos visualizarla a simple vista desde la columna **Última actualización**
 
-<figure><img src="../.gitbook/assets/33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/42.png" alt=""><figcaption></figcaption></figure>
 
-También podemos ver los detalles de la indexación, ingresando por los **tres puntitos > Ver detalles de indexación.** <br>
+También podemos ver los detalles de la indexación, ingresando por los **tres puntitos > Ver detalles de indexación.**&#x20;
 
-<figure><img src="../.gitbook/assets/34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/43.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
+En este caso, se indica que la última vez en que se indexó el producto fue el 17 de Diciembre de 2025. Supongamos que hoy es 18 de Diciembre y que los cambios ya deberían estar impactados. En ese caso, haremos click a "**Editar producto**".
 
-En este caso, se indica que la última vez en que se indexó el producto fue el 19 Agosto de 2025. Supongamos que hoy es 20 de Agosto y que los cambios ya deberían estar impactados. En ese caso, haremos click a "Editar producto".
+Ya dentro de las opciones para modificar el producto, haremos algún cambio que no sea significante en el producto (por ejemplo, sumar un espacio al final de la descripción del producto) para que nos aparezca la opción "**Guardar**" y le hacemos click.
 
-Ya dentro de las opciones para modificar el producto, haremos algún cambio que no sea significante en el producto (por ejemplo, sumar un espacio al final de la descripción del producto) para que nos aparezca la opción "**Guardar**" y le hacemos click.<br>
-
-<figure><img src="../.gitbook/assets/35.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/45.png" alt=""><figcaption></figcaption></figure>
 
 De esta forma, sin necesidad de hacer ningún cambio estaremos forzando a VTEX a reindexar ese producto en específico, por lo que luego de, a mas tardar, 1 hora, ya debería tener la nueva fecha de indexación.
 
@@ -44,29 +49,29 @@ Es importante, no obstante, entender que el proceso de indexado es un producto a
 
 Por ello, se sugiere siempre ser mesurados con el reindexado masivo. Más vale ser precavido y reindexar de a un departamento o de a una categoría por vez, y asegurarse que no se comprometerá al catálogo.
 
-Para forzar un reindexado masivo es necesario dirigirse al módulo [**Importación y exportación**](importacion-exportacion.md) y hacer click en la opción de Filtrar resultados o realizar una búsqueda.<br>
+Para forzar un reindexado masivo es necesario dirigirse al módulo [**Importación y exportación**](importacion-exportacion.md) y hacer click en la opción de Filtrar resultados o realizar una búsqueda.
 
-<figure><img src="../.gitbook/assets/36.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/46 (1).png" alt=""><figcaption></figcaption></figure>
 
-Allí se debe ir hasta Categoría y seleccionar la categoría deseada a reindexar. En este caso, utilizaremos el departamento Camisas.<br>
+Allí se debe ir hasta Categoría y seleccionar la categoría deseada a reindexar. En este caso, utilizaremos el departamento Cocina.
 
-<figure><img src="../.gitbook/assets/17 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/47 (1).png" alt=""><figcaption></figcaption></figure>
 
-Hecho eso, exportaremos el catálogo en la sección de Exportación/Importación que está debajo de los filtros:<br>
+Hecho eso, exportaremos el catálogo en la sección de Exportación/Importación que está debajo de los filtros:
 
-<figure><img src="../.gitbook/assets/37.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/48 (1).png" alt=""><figcaption></figcaption></figure>
 
 Al exportarse, dará un mensaje donde se podrá descargar el departamento recién exportado. Ni bien descargado, debemos hacer click en Importar e importar el catálogo nuevamente sin realizar ninguna modificación ni edición del archivo. De esta forma nos aseguraremos que no estaremos realizando ningún cambio indeseado en productos, sino simplemente forzar la reindexación de todos esos productos.
 
-<figure><img src="../.gitbook/assets/farmmm.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/49.gif" alt=""><figcaption></figcaption></figure>
 
 Hecho esto, podremos verificar desde los dos módulos que sirven para monitorear la indexación de productos. Uno en **Catálogo > Informes**.
 
-<figure><img src="../.gitbook/assets/38.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/50 (1).png" alt=""><figcaption></figcaption></figure>
 
 Y el otro, en **Storefront > Intelligent Search > Historial de indexación**
 
-<figure><img src="../.gitbook/assets/39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/51 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Reindexar toda la base
 

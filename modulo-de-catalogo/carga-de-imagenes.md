@@ -2,6 +2,10 @@
 description: >-
   Para realizar la carga de imágenes existen dos formas, dependiendo del volumen
   y la disponibilidad/comodidad de los datos: manual o masivo.
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-catalogo/carga-de-imagenes
 ---
 
 # 👕 Carga de imágenes
@@ -12,25 +16,25 @@ La carga de imágenes se hace únicamente por SKU. Los productos no tienen carga
 
 ## Carga manual
 
-Para hacer la carga manual, posterior a la [carga de productos y skus](carga-de-productos-y-skus.md), nos dirigimos al SKU al que le queremos cargar las imágenes:<br>
+Para hacer la carga manual, posterior a la [carga de productos y skus](carga-de-productos-y-skus.md), nos dirigimos al SKU al que le queremos cargar las imágenes:
 
-<figure><img src="../.gitbook/assets/image (99).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/13 (2).png" alt=""><figcaption></figcaption></figure>
 
-Una vez ahí, nos dirigimos a la pestaña **SKUs**, a la sección **Contenido Multimedia** y desde el ícono de Imágenes podremos cargar las imágenes que necesitemos. El texto no es obligatorio y etiqueta lo utilizaremos únicamente en casos particulares.
+Una vez ahí, nos dirigimos a la pestaña **SKUs**, a la sección **Contenido Multimedia** y desde el ícono de Imágenes podremos cargar las imágenes que necesitemos. El texto no es obligatorio y etiqueta lo utilizaremos únicamente en casos particulares.<br>
 
-<figure><img src="../.gitbook/assets/2 (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/20.png" alt=""><figcaption></figcaption></figure>
 
-También veremos varias imágenes: en principio, se puede distinguir la imagen principal de ese SKU porque tiene una estrellita que la identifica como la principal:
+También veremos varias imágenes: en principio, se puede distinguir la imagen principal de ese SKU porque tiene una estrellita que la identifica como la principal:<br>
 
-<figure><img src="../.gitbook/assets/13 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/21.png" alt=""><figcaption></figcaption></figure>
 
-En caso que queramos modificar la imagen principal, sólo debemos arrastrar la imagen que queramos a la primera posición y quedará destacada como la principal:<br>
+En caso que queramos modificar la imagen principal, sólo debemos arrastrar la imagen que queramos a la primera posición y quedará destacada como la principal:
 
-<figure><img src="../.gitbook/assets/11.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/22.gif" alt=""><figcaption></figcaption></figure>
 
-Una vez completado y tengamos todas las imágenes necesarias cargadas, haremos click en "**Guardar**" para guardar los cambios en ese SKU.<br>
+Una vez completado y tengamos todas las imágenes necesarias cargadas, haremos click en "**Guardar**" para guardar los cambios en ese SKU.
 
-<figure><img src="../.gitbook/assets/14 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/23.png" alt=""><figcaption></figcaption></figure>
 
 ## Carga masiva
 

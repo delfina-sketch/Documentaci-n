@@ -2,6 +2,10 @@
 description: >-
   Para realizar la carga de productos existen dos formas, dependiendo del
   volumen y la disponibilidad/comodidad de los datos: manual o masivo.
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-catalogo/carga-de-productos-y-skus
 ---
 
 # 👕 Carga de Productos y Skus
@@ -14,18 +18,18 @@ Para más información sobre todas las cargas masivas, es recomendable revisar p
 
 Antes de comenzar, es importante dejar clara la diferencia entre producto y SKU.
 
-**Producto** es como se le llama a un artículo que, por sus características, puede o no tener distintas variantes de sí mismo. Por ejemplo, **Vestido largo Lenzin de belleza botánica rosa**.
+**Producto** es como se le llama a un artículo que, por sus características, puede o no tener distintas variantes de sí mismo. Por ejemplo, **Set de Fundas de almohadas Queen Bambu Lisas.**&#x20;
 
-**SKU** por el otro lado, es la variante específica de un producto, normalmente asociada al talle o al color. Retomando el ejemplo anterior, si **Vestido largo Lenzin de belleza botánica rosa** es un producto, su variante **COLOR: AMARILLO - TALLE: XS** sería el SKU.
+**SKU** por el otro lado, es la variante específica de un producto, normalmente asociada al talle o al color. Retomando el ejemplo anterior, si **Set de Fundas de almohadas Queen Bambu Lisas** es un producto, su variante **Color Blanco** sería el SKU.
 
 Un producto podrá estar compuesto de uno o más SKUs, pero un SKU estará siempre ligado solo a un único producto. Tanto producto como SKU tienen sus códigos identificatorios propios, por lo que es importante diferenciar a la hora de hablar de los códigos asignados por VTEX (ID de Producto e ID de SKU) o de los asignados por nosotros mismos (Product Ref ID y SKU Ref ID).
 
-Por esto mismo, la **Vestido largo Lenzin de belleza botánica rosa** **color: Amarillo Talle: XS** podría tener hasta 4 códigos de identificación distintos (sin contar el EAN/UPC), como por ejemplo sería:
+Por esto mismo, la **Set de Fundas de almohadas Queen Bambu Lisas** **Color Blanco** podría tener hasta 4 códigos de identificación distintos (sin contar el EAN/UPC), como por ejemplo sería:
 
-* Product ID: 4
-* SKU ID: 6
-* Código de referencia de producto: 332266
-* Código de referencia de SKU: 332266
+* Product ID: 10681
+* SKU ID: 18525
+* Código de referencia de producto: 40902Q08340
+* Código de referencia de SKU: 40902Q08340%H
 
 {% hint style="warning" %}
 Confundir ID de Producto con ID de SKU podría traer inconvenientes a la hora de ejecutar tareas operativas diarias, como por ejemplo en la carga de promociones, de colecciones, cambio de precios, etcétera. Siempre es mejor asegurarse de con qué tipo de código se estará trabajando.
@@ -33,16 +37,16 @@ Confundir ID de Producto con ID de SKU podría traer inconvenientes a la hora de
 
 ### Carga manual
 
-Para realizar la carga manual de producto, nos debemos dirigir al administrador e ingresar a **Catálogo > Productos y SKUs**<br>
+Para realizar la carga manual de producto, nos debemos dirigir al administrador e ingresar a **Catálogo > Productos y SKUs**
 
-<figure><img src="../.gitbook/assets/1 (14).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/1 (2).png" alt=""><figcaption></figcaption></figure>
 
-Allí nos saldrá la lista de productos y SKUs cargados actualmente, y a la derecha tendremos el botón para **agregar producto**. Le hacemos click.
+Allí nos saldrá la lista de productos y SKUs cargados actualmente, y a la derecha tendremos el botón para **agregar nuevos productos**. Le hacemos click.
 
 Al ingresar, podremos ingresar a través de dos pestañas: Producto y SKUs. \
-Ingresamos por Producto y tendremos algunos campos a completar:<br>
+Ingresamos por Producto y tendremos algunos campos a completar:
 
-<figure><img src="../.gitbook/assets/image (68).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 
 *   **Información general:** Información básica que debes completar para empezar a vender tu producto.
 
@@ -52,13 +56,13 @@ Ingresamos por Producto y tendremos algunos campos a completar:<br>
 
 
 
-    <figure><img src="../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (118).png" alt=""><figcaption></figcaption></figure>
 
     * **Marca:** Marca del producto, debe estar previamente registrada ya que debe elegirse de un desplegable.&#x20;
     * **Categoría:** Categoría del propio árbol de categorías del producto, también debe estar previamente registrada.
     * **Políticas comerciales:** Política comercial a la que aplica. La misma debe estar previamente registrada.
 
-<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (119).png" alt=""><figcaption></figcaption></figure>
 
 * **SEO**: Estos campos influyen en el ranking del producto en motores de búsqueda como Google y Bing.
   * **Categoría global de VTEX**: Categoría del árbol predefinido de VTEX. Si bien no es obligatorio, es recomendable registrarla para una buena integración con Google Shopping o Marketplaces.
@@ -66,7 +70,7 @@ Ingresamos por Producto y tendremos algunos campos a completar:<br>
   * **Título de página:** Texto de la pestaña del navegador (importante para SEO)
   *   **Metadescripción:** Muy breve descripción del producto, utilizado para SEO y para la información de los motores de búsqueda. La misma no debe excederse de 160 caracteres. <br>
 
-      <figure><img src="../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
 *   **Storefront:**
 
     * **Mostrar en el sitio web:** Activa o desactiva su visibilidad en la tienda.
@@ -76,7 +80,7 @@ Ingresamos por Producto y tendremos algunos campos a completar:<br>
     * **Categorías similares: P**ermite que un producto se muestre en más de una categoría, sin necesidad de duplicar la información del producto.&#x20;
     * **Prioridad en el orden de búsqueda:**  Permite **d**eterminar mayor o menor relevancia a los productos a la hora de hacer activaciones con la búsqueda inteligente. Mayor puntuación = mayor visibilidad.
 
-    <figure><img src="../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (122).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="danger" %}
 Las tiendas VTEX IO utilizan el buscador inteligente de VTEX el cual utiliza la creación de [sinónimos ](sinonimos.md)para las búsquedas en lugar del campo **Palabras sustitutas.**&#x20;
@@ -103,34 +107,34 @@ Tampoco deben usarse las siguientes palabras reservadas:
   * **Código de referencia de producto**: Campo que nos permite agregar nuestro propio código de referencia interno.
   *   **Código fiscal**: Número de identificación fiscal, normalmente no se utiliza.<br>
 
-      <figure><img src="../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
 *   **Especificaciones:** En caso de haber creado especificaciones de producto, se listarán en este apartado con sus opciones para seleccionar:<br>
 
-    <figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 
 Ahora pasando a la pestaña de SKUs, encontraremos otros campos relevantes para la configuración de variantes. Desde el + podremos agregar la cantidad de SKUs que necesitemos:
 
-<figure><img src="../.gitbook/assets/image (69).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption></figcaption></figure>
 
-* **Nombre:** Será el nombre específico de esa variante. Ejemplo: Si el nombre de producto (autocompletado) es **Vestido largo Lenzin de belleza botánica rosa**, el del SKU sería **color: Amarillo Talle: XS**.
+* **Nombre:** Será el nombre específico de esa variante. Ejemplo: Si el nombre de producto (autocompletado) es **Set de Fundas de Almohadas Queen Bambú Lisas**, el del SKU sería **Color Blanco**
 * **Activo:** Nos dirá si la variante está o no activo.&#x20;
-*   **Especificaciones:** Desde esta pestaña, vamos a visualizar las especificaciones creadas para este SKU desde la categoría y podremos asignarle los valores correspondientes. Para este ejemplo, tenemos creadas las especificaciones de Talle y Color. <br>
+*   **Especificaciones:** Desde esta pestaña, vamos a visualizar las especificaciones creadas para este SKU desde la categoría y podremos asignarle los valores correspondientes. Para este ejemplo, tenemos creadas la especificación de Color. <br>
 
-    <figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
 * **Contenido multimedia:** En este apartado podemos subir los archivos que serán relevantes para este SKU como:
   * **Imágenes:** Desde el icono de la imagen debemos subir los archivos.&#x20;
-  *   **Videos:** Desde el **+Agregar,** nos abrirá un modal para completar la URL.<br>
+  * **Videos:** Desde el **+Agregar,** nos abrirá un modal para completar la URL.
 
-      <figure><img src="../.gitbook/assets/2 (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/4 (1).png" alt=""><figcaption></figcaption></figure>
 
-<div align="right"><figure><img src="../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure></div>
+<div align="right"><figure><img src="../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure></div>
 
 * **Identificadores:**
   * **Código de referencia:** Es el código interno de nuestra organización para esa variante específica.
   * **EAN/UPC:** Sirve para completar con nuestro EAN/UPC en caso de ser necesario.
   *   **Código del Fabricante:** proporcionado por el fabricante para identificar su producto. Si algún producto tiene un código específico, este campo debe rellenarse.<br>
 
-      <figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 * **Logística:**
   * **Modal (opcional):** En caso de haber activado este modal para logística, nos aparecerán las opciones que hayamos configurado. Más información: [Modal logística](https://help.vtex.com/es/tutorial/como-se-maneja-el-modal--tutorials_125)
   * **Peso, altura, anchura y longitud para envío**: Son obligatorias, la única considerada en inventario y envío es peso, pero es necesario ser consistente con los datos.
@@ -139,14 +143,14 @@ Ahora pasando a la pestaña de SKUs, encontraremos otros campos relevantes para 
     * **Unidad de Medida:** utilizada apenas en casos en los que es necesario convertir la unidad de medida para la venta. En este caso, un (de unidad).
     *   **Multiplicador de Unidad:** unidad numérica que multiplica la cantidad seleccionada del producto cuando se agrega al carrito. En este caso, 1.<br>
 
-        <figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+        <figure><img src="../.gitbook/assets/image (96).png" alt=""><figcaption></figcaption></figure>
 * **Estrategia comercial:**&#x20;
   * **Condición Comercial:** utilizado para definir promociones/reglas de pago en cuotas específicas para SKUs. En este caso, siempre "Padräo".
   * **Valor de fidelidad:** Se utiliza para sistemas de fidelidad.
   * **Fecha de preventa:** Sirve para registrar el SKU como preventa (de estar configurado).
   *   **Generar crédito en tarjeta de regalo?:** <br>
 
-      <figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
 * **Personalizaciones:** Podremos agregar anexos o servicios adicionales para este producto.&#x20;
 * **Recomendaciones de cross-sell y up-sell:** Nos permite cargar otros productos como recomendaciones. Pueden ser de 4 tipos distintos:
   * **Similares (Productos Sustitutos):** tiene la función de mostrar en la página del producto otras opciones que son similares al mismo. Límite de 50.
@@ -154,18 +158,18 @@ Ahora pasando a la pestaña de SKUs, encontraremos otros campos relevantes para 
   * **Sugeridos:** sugiere nuevos SKUs al SKU que se está registrando. Si está registrando un vestido, coloca un cinturón como sugerencia. Sin embargo, el cliente no puede comprarlos juntos. Es necesario entrar en la página de cada uno de los ítems que quiere comprar.
   *   **Mostrar Junto:** muestra los SKUs de los productos sugeridos para su compra en conjunto.<br>
 
-      <figure><img src="../.gitbook/assets/image (70).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
 *   **Atributos:** Nos permite crear y asignar un atributo determinado y aplicar a todos los SKUs de ese producto. <br>
 
-    <figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/image (115).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Al ser un tema amplio, **especificaciones se abordará en la siguiente documentación:** [**Especificaciones**](importacion-exportacion.md)
 {% endhint %}
 
-Una vez hayamos completado toda la información de nuestro SKU, le damos a "Guardar" y ¡listo! Ya con el SKU guardado, podremos repetir el proceso cuantas veces sea necesario para registrar cada una de las variantes posibles de ese producto.<br>
+Una vez hayamos completado toda la información de nuestro SKU, le damos a "Guardar" y ¡listo! Ya con el SKU guardado, podremos repetir el proceso cuantas veces sea necesario para registrar cada una de las variantes posibles de ese producto.
 
-<figure><img src="../.gitbook/assets/3 (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/7 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Carga masiva
 

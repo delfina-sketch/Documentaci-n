@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/elementos-del-site-editor
+---
+
 # 💻 Elementos del Site Editor
 
 ## Elementos del Site Editor
@@ -6,21 +13,21 @@ En la parte superior del Site Editor se encontrarán distintas secciones, que ex
 
 ### Barra central
 
-La barra central es la barra de dirección de la página en la que estamos actualmente. Es como si tuviese incluido ya el link, por ejemplo, powsa.com. Entonces, si nosotros en URL escribimos "/locales", Site Editor nos dará la previsualización de la URL powsa.com/locales. Por defecto cae en "/", que sería la home.<br>
+La barra central es la barra de dirección de la página en la que estamos actualmente. Es como si tuviese incluido ya el link, por ejemplo, powsa.com. Entonces, si nosotros en URL escribimos "/sucursales", Site Editor nos dará la previsualización de la URL arredo.com.ar/locales. Por defecto cae en "/", que sería la home.<br>
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2 (12).png" alt=""><figcaption></figcaption></figure>
 
 ### Selector de bloques
 
-El siguiente ícono es el selector de bloques. Como nosotros podemos navegar con el Site Editor por la tienda, tenemos que poder indicarle a VTEX cuándo el click significa navegar y cuándo significa que se desea editar ese elemento. Con el Selector de bloque activado, podremos indicarle que deseamos editar lo que tenemos debajo del mouse.<br>
+El siguiente ícono es el selector de bloques. Como nosotros podemos navegar con el Site Editor por la tienda, tenemos que poder indicarle a VTEX cuándo el click significa navegar y cuándo significa que se desea editar ese elemento. Con el Selector de bloque activado, podremos indicarle que deseamos editar lo que tenemos debajo del mouse.
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/3 (9).png" alt=""><figcaption></figcaption></figure>
 
 ### Visualización en dispositivos
 
 Los tres íconos representan la vista en los tres tipos de dispositivo: desktop, tablet y mobile. Tablet es una vista expandida de mobile, por lo que principalmente utilizaremos desktop y mobile.<br>
 
-<figure><img src="../.gitbook/assets/4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/4 (9).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Es importante interiorizarse con la diferencia entre desktop y mobile, ya que muchas configuraciones se establecen por separado. Es decir, lo que yo configuro en desktop no se configura en mobile ya que se configura específicamente para mobile.
@@ -32,11 +39,11 @@ Esto quiere decir que cualquier cambio que hagamos, debemos asegurarnos de hacer
 
 El último ícono sirve para ocultar la lista de bloques que veremos más adelante, para tener un panorama más fiel de cómo se verá la tienda en el navegador.<br>
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/5 (6).png" alt=""><figcaption></figcaption></figure>
 
 La lista de bloques que comentamos en el punto anterior, es el listado que está a la derecha del site editor.
 
-<figure><img src="../.gitbook/assets/6.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/6 (6).png" alt=""><figcaption></figcaption></figure>
 
 Muchas veces, con el selector de bloque no llegamos a ver exactamente lo que necesitamos editar y se hace engorroso. Para eso existe el selector de bloques, que tiene listado absolutamente todos los elementos que componen nuestra tienda.
 

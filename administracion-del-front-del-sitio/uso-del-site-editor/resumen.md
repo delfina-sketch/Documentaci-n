@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/administracion-del-front-del-sitio/uso-del-site-editor/resumen
+---
+
 # Resumen
 
 * Siempre es importante considerar que, aunque hay cambios que sí son para ambas versiones, hay otros cambios que no impactan de una versión a otra (desktop/mobile). Es importante saber dónde, si en el mismo bloque o si en un bloque a parte, se hace la edición del contenido en la otra versión para guardar simetría entre mobile y escritorio.

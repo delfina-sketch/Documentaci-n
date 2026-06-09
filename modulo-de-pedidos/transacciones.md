@@ -1,3 +1,10 @@
+---
+metaLinks:
+  alternates:
+    - >-
+      https://app.gitbook.com/s/72B6lE7Nn0jKtcyB10gI/modulo-de-pedidos/transacciones
+---
+
 # 🛒 Transacciones
 
 ## Descripción
@@ -8,19 +15,19 @@ Si alguno de esos cuatro eventos falla, la transacción será rechazada, pero es
 
 ## Visualización
 
-Desde el módulo de **Pedidos ->Transacciones** es posible consultar sobre el estado de una transacción en particular.
+Desde el módulo de **Pedidos >Transacciones** es posible consultar sobre el estado de una transacción en particular.
 
-<figure><img src="../.gitbook/assets/13 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
 
 Para emparejar la orden con su respectiva transacción, debemos tomar el número de clave que se encuentra entre paréntesis en el detalle de la orden o al final del número de orden dentro del listado de detalle de todos los pedidos:<br>
 
-<figure><img src="../.gitbook/assets/16 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/16 (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Captura de Pantalla 2024-02-05 a la(s) 17.38.33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/17 (1).png" alt=""><figcaption></figcaption></figure>
 
-De esta forma, podremos emparejar la orden con su correspondiente transacción:
+De esta forma, podremos emparejar la orden con su correspondiente transacción:<br>
 
-<figure><img src="../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/18 (1).png" alt=""><figcaption></figcaption></figure>
 
 Dentro de la transacción encontraremos todos los datos respecto del intercambio de información entre VTEX y la pasarela de pago, y tanto si fue aceptado como si fue rechazado.
 
